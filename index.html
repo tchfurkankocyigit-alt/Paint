@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Paint</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<script src="script.js" defer></script>
+</head>
+<body>
+
+	<div class="container">
+		<section class="tools-board">
+			<div class="row">
+				<label class="title">Şekiller</label>
+				<ul class="options">
+					<li class="option tool" id="select">
+						<img src="icons/choose.svg" alt="">
+						<span>Seç</span>
+					</li>
+					<li class="option tool" id="rectangle">
+						<img src="icons/rectangle.svg" alt="">
+						<span>Dikdörtgen</span>
+					</li>
+					<li class="option tool" id="circle">
+						<img src="icons/circle.svg" alt="">
+						<span>Daire</span>
+					</li>
+					<li class="option tool" id="triangle">
+						<img src="icons/triangle.svg" alt="">
+						<span>Üçgen</span>
+					</li>
+					<li class="option tool" id="heart">
+						<img src="icons/heart.svg" alt="">
+						<span>Kalp</span>
+					</li>
+					<li class="option tool" id="pentagon">
+						<img src="icons/pentagon.svg" alt="">
+						<span>Beşgen</span>
+					</li>
+					<li class="option">
+						<input type="checkbox" id="fill-color">
+						<label for="fill-color">Doldur</label>
+					</li>
+				</ul>
+			</div>
+			<div class="row">
+				<label class="title">Araçlar</label>
+				<ul class="options">
+					<li class="option active tool" id="brush">
+						<img src="icons/brush.svg" alt="">
+						<span>Fırça</span>
+					</li>
+					<li class="option tool" id="eraser">
+						<img src="icons/eraser.svg" alt="">
+						<span>Silgi</span>
+					</li>
+					<li class="option tool" id="undo">
+						<img src="icons/undo.svg" alt="">
+						<span>Geri Al</span>
+					</li>
+					<li class="option">						
+						<input type="range" id="size-slider" min="1" max="30" value="10">
+					</li>
+				</ul>
+			</div>
+			<div class="row colors">
+				<label class="title">Renkler</label>
+				<ul class="options">
+					<li class="option"></li>
+					<li class="option selected"></li>
+					<li class="option"></li>
+					<li class="option"></li>
+					<li class="option">
+						<input type="color" id="color-picker" value="#4a98f7">
+					</li>					
+				</ul>
+			</div>
+			<div class="row buttons">
+				<button class="clear-canvas">Tuvali Temizle</button>
+				<button class="save-img">Resim Olarak Kaydet</button>
+			</div>			
+		</section>
+		<section class="drawing-board">
+			<canvas></canvas>
+		</section>
+	</div>
+
+</body>
+</html>
